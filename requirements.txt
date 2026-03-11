@@ -1,0 +1,9 @@
+torch
+torchvision
+gymnasium[atari]
+ale-py
+shimmy[atari]
+AutoROM[accept-rom-license]
+numpy
+matplotlib
+opencv-python
